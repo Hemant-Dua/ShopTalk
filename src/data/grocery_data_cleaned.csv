@@ -1,0 +1,123 @@
+,Product_Name,Catagory,Unit_Price
+0,sushi rice,Grains & Pulses,$4.50 
+1,arabica coffee,Beverages,$20.00 
+2,black rice,Grains & Pulses,$6.00 
+3,long grain rice,Grains & Pulses,$1.50 
+4,plum,Fruits & Vegetables,$4.00 
+5,all-purpose flour,Grains & Pulses,$1.75 
+6,corn oil,Oils & Fats,$2.50 
+7,egg (goose),Dairy,$2.50 
+8,greek yogurt,Dairy,$3.00 
+9,egg (duck),Dairy,$1.00 
+11,white sugar,Grains & Pulses,$2.00 
+12,rye bread,Bakery,$3.00 
+14,strawberries,Fruits & Vegetables,$6.00 
+15,feta cheese,Dairy,$7.00 
+16,bread flour,Grains & Pulses,$1.50 
+17,swiss cheese,Dairy,$8.00 
+20,spinach,Fruits & Vegetables,$2.50 
+21,trout,Seafood,$12.00 
+22,green beans,Fruits & Vegetables,$2.00 
+23,cabbage,Fruits & Vegetables,$1.00 
+24,parmesan cheese,Dairy,$12.00 
+25,raw sugar,Grains & Pulses,$1.50 
+26,egg (quail),Dairy,$0.80 
+27,mushrooms,Fruits & Vegetables,$6.00 
+28,oatmeal biscuit,Bakery,$5.00 
+29,pear,Fruits & Vegetables,$4.50 
+30,cucumber,Fruits & Vegetables,$1.75 
+31,pineapple,Fruits & Vegetables,$3.50 
+32,olive oil,Oils & Fats,$6.00 
+33,herbal tea,Beverages,$30.00 
+34,haddock,Seafood,$9.00 
+35,onion,Fruits & Vegetables,$2.00 
+38,zucchini,Fruits & Vegetables,$2.50 
+39,short grain rice,Grains & Pulses,$3.00 
+40,mango,Fruits & Vegetables,$5.00 
+41,lemon,Fruits & Vegetables,$2.30 
+42,black coffee,Beverages,$15.00 
+43,butter,Dairy,$3.00 
+44,multigrain bread,Bakery,$3.50 
+47,kiwi,Fruits & Vegetables,$6.00 
+49,sourdough bread,Bakery,$4.00 
+51,orange,Fruits & Vegetables,$3.00 
+53,white bread,Bakery,$2.50 
+54,green coffee,Beverages,$12.00 
+58,sardines,Seafood,$6.00 
+60,carrot,Fruits & Vegetables,$1.50 
+61,black tea,Beverages,$5.00 
+64,ricotta cheese,Dairy,$6.00 
+66,white tea,Beverages,$25.00 
+68,mozzarella cheese,Dairy,$7.00 
+69,broccoli,Fruits & Vegetables,$4.00 
+70,eggplant,Fruits & Vegetables,$3.00 
+72,heavy cream,Dairy,$4.00 
+73,bell pepper,Fruits & Vegetables,$4.45 
+77,arborio rice,Grains & Pulses,$4.50 
+78,potato,Fruits & Vegetables,$1.20 
+80,butter biscuit,Bakery,$6.00 
+81,peas,Fruits & Vegetables,$3.00 
+82,cream,Dairy,$2.50 
+89,peanut oil,Oils & Fats,$4.00 
+90,blueberries,Fruits & Vegetables,$10.00 
+91,chocolate biscuit,Bakery,$5.00 
+92,cheese,Dairy,$9.00 
+93,palm oil,Oils & Fats,$1.80 
+95,garlic,Fruits & Vegetables,$7.00 
+96,jasmine rice,Grains & Pulses,$4.75 
+97,rice flour,Grains & Pulses,$2.00 
+102,cottage cheese,Dairy,$5.00 
+103,whipped cream,Dairy,$4.00 
+104,almond flour,Grains & Pulses,$9.50 
+106,tilapia,Seafood,$7.00 
+107,lettuce,Fruits & Vegetables,$2.00 
+111,coconut,Fruits & Vegetables,$5.00 
+112,cod,Seafood,$8.00 
+113,banana,Fruits & Vegetables,$98.43 
+115,pomegranate,Fruits & Vegetables,$6.00 
+117,peach,Fruits & Vegetables,$4.00 
+126,white rice,Grains & Pulses,$1.80 
+127,cauliflower,Grains & Pulses,$3.20 
+128,canola oil,Oils & Fats,$2.30 
+129,avocado oil,Oils & Fats,$10.00 
+131,gouda cheese,Dairy,$7.00 
+134,tuna,Seafood,$18.00 
+135,buttermilk,Dairy,$2.50 
+139,sour cream,Dairy,$4.00 
+146,green tea,Beverages,$8.00 
+150,powdered sugar,Grains & Pulses,$2.50 
+156,vegetable oil,Oils & Fats,$2.00 
+158,cheddar cheese,Dairy,$9.00 
+160,egg (turkey),Dairy,$2.50 
+162,sesame oil,Oils & Fats,$6.50 
+166,asparagus,Fruits & Vegetables,$5.00 
+171,whole wheat flour,Grains & Pulses,$2.75 
+172,robusta coffee,Beverages,$10.00 
+173,watermelon,Fruits & Vegetables,$3.00 
+178,anchovies,Seafood,$10.00 
+185,basmati rice,Grains & Pulses,$4.50 
+195,sunflower oil,Oils & Fats,$2.50 
+200,lime,Fruits & Vegetables,$2.00 
+228,digestive biscuit,Bakery,$4.00 
+233,kale,Fruits & Vegetables,$4.00 
+244,mackerel,Seafood,$7.50 
+260,milk,Dairy,$1.00 
+267,grapes,Fruits & Vegetables,$5.50 
+272,brown rice,Grains & Pulses,$2.50 
+278,halibut,Seafood,$20.00 
+283,apricot,Fruits & Vegetables,$5.00 
+285,evaporated milk,Dairy,$2.00 
+288,papaya,Fruits & Vegetables,$4.50 
+292,yogurt,Dairy,$1.75 
+296,apple,Fruits & Vegetables,$3.50 
+304,coconut sugar,Grains & Pulses,$5.00 
+305,tomato,Fruits & Vegetables,$2.50 
+354,vanilla biscuit,Bakery,$5.50 
+363,wild rice,Grains & Pulses,$10.00 
+366,salmon,Seafood,$15.00 
+382,sweet potato,Fruits & Vegetables,$2.00 
+384,coconut oil,Oils & Fats,$5.00 
+388,whole wheat bread,Bakery,$3.50 
+605,cherry,Fruits & Vegetables,$8.00 
+614,egg (chicken),Dairy,$0.20
+700,egg,Dairy,$0.20
