@@ -1,5 +1,13 @@
 # ShopTalk — Voice Command Shopping Assistant (MVP)
 
+## 🚀 Live Demo
+
+Deployed Application:
+👉 https://shoptalk01.vercel.app/
+
+The application is fully deployed and publicly accessible.
+No local setup is required—users can interact directly via the browser using voice commands.
+
 ## Overview
 
 **ShopTalk** is a browser-based, voice-driven shopping list application that allows users to add, remove, and manage shopping items using natural language voice commands.  
